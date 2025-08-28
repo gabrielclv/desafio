@@ -1,0 +1,22 @@
+{
+  "name": "desafio",
+  "version": "1.0.0",
+  "description": "",
+  "main": "desafiobfdjs.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gabrielclv/desafio.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/gabrielclv/desafio/issues"
+  },
+  "homepage": "https://github.com/gabrielclv/desafio#readme",
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  }
+}
